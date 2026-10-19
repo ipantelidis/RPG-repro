@@ -1,0 +1,12 @@
+__pycache__/
+artifacts/
+output/**
+!output/
+!output/**/
+!output/**/.gitkeep
+cache/
+ckpt/
+logs/
+tensorboard/
+configs/rpg/local.yaml
+results/figures/
